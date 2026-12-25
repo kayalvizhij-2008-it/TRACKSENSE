@@ -10,8 +10,7 @@ export default defineConfig({
     rollupOptions: {
       output: {
         manualChunks: {
-          three: ['three', '@react-three/fiber', '@react-three/drei'],
-          post: ['@react-three/postprocessing', 'postprocessing'],
+          three: ['three', '@react-three/fiber', '@react-three/drei', '@react-three/postprocessing', 'postprocessing'],
           charts: ['recharts'],
           motion: ['gsap', 'framer-motion'],
         },
